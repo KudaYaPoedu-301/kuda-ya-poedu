@@ -9,8 +9,28 @@
 </head>
 <body class="body">
   <div class="page">
+    <header class="header">
+      <nav class="header__nav" aria-label="Основная навигация">
+        <ul class="header__links">
+          <li><a class="header__link" href="#dreams">Мечты</a></li>
+          <li><a class="header__link" href="#expectations">Ожидания</a></li>
+          <li><a class="header__link" href="#reality">Реальность</a></li>
+        </ul>
+      </nav>
+      <button class="header__link header__complaint" type="button" id="feedback-open">Пожаловаться</button>
+    </header>
     <main class="content">
     </main>
+    <dialog class="feedback" id="feedback">
+      <form class="feedback__form" method="dialog">
+        <h2 class="feedback__title">Обратная связь</h2>
+        <label class="feedback__label" for="feedback-message">Ваше сообщение</label>
+        <textarea class="feedback__message" id="feedback-message" rows="4" placeholder="Опишите, что можно улучшить"></textarea>
+        <p class="feedback__note">Учебная форма: сообщение не передаётся на сервер.</p>
+        <button class="feedback__close" type="submit">Закрыть</button>
+      </form>
+    </dialog>
+    <script src="./scripts/feedback.js" defer></script>
   </div>
 </body>
 </html>
