@@ -1,0 +1,10 @@
+.footer {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-height: 698px;
+  background: #fecda7;
+  padding: 60px 24px;
+}
+@media (max-width: 1024px) { .footer { min-height: 480px; } }
+@media (max-width: 600px) { .footer { min-height: 250px; } }
