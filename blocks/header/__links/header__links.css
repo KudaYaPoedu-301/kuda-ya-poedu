@@ -1,0 +1,11 @@
+.header__links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 600px) {
+  .header__links { gap: 12px 18px; }
+}
