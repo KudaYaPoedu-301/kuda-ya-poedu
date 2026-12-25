@@ -1,0 +1,6 @@
+.place__paragraph {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.place__paragraph:last-child { margin-bottom: 0; }
