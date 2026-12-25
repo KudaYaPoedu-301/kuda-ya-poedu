@@ -28,3 +28,10 @@
 @import url("./blocks/place/__text/place__text.css");
 @import url("./blocks/place/__paragraph/place__paragraph.css");
 @import url("./blocks/place/_reverse/place_reverse.css");
+@import url("./blocks/testimonials/testimonials.css");
+@import url("./blocks/testimonials/__label/testimonials__label.css");
+@import url("./blocks/testimonials/__title/testimonials__title.css");
+@import url("./blocks/testimonials/__list/testimonials__list.css");
+@import url("./blocks/testimonials/__item/testimonials__item.css");
+@import url("./blocks/testimonials/__name/testimonials__name.css");
+@import url("./blocks/testimonials/__quote/testimonials__quote.css");
