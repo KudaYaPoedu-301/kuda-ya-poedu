@@ -35,3 +35,5 @@
 @import url("./blocks/testimonials/__item/testimonials__item.css");
 @import url("./blocks/testimonials/__name/testimonials__name.css");
 @import url("./blocks/testimonials/__quote/testimonials__quote.css");
+@import url("./blocks/footer/footer.css");
+@import url("./blocks/footer/__copyright/footer__copyright.css");
