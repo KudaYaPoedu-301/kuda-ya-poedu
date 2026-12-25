@@ -1,0 +1,6 @@
+.place__media {
+  grid-area: photo;
+  position: relative;
+  min-height: 0;
+}
+@media (max-width: 600px) { .place__media { aspect-ratio: 6 / 5; } }
