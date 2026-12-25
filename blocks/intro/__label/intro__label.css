@@ -1,0 +1,10 @@
+.intro__label {
+  margin: 0 0 32px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: #a65a24;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+@media (max-width: 600px) { .intro__label { margin-bottom: 20px; } }

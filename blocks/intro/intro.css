@@ -1,0 +1,17 @@
+.intro {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+  padding: 94px clamp(24px, 12.22vw, 176px) 148px clamp(24px, 5.55vw, 80px);
+}
+@media (max-width: 1024px) {
+  .intro { padding: 72px 48px 100px; gap: 32px; }
+}
+@media (max-width: 768px) {
+  .intro { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); padding: 56px 24px 72px; gap: 24px; }
+}
+@media (max-width: 600px) {
+  .intro { grid-template-columns: minmax(0, 1fr); padding: 64px 24px; gap: 32px; }
+}

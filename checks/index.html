@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка адаптивности — Куда я поеду</title>
+  <link rel="stylesheet" href="./checks.css">
+  <script src="./checks.js" defer></script>
+</head>
+<body class="checks">
+  <header class="checks__header">
+    <h1 class="checks__title">Проверка адаптивности</h1>
+    <p class="checks__note">Сайт загружается внутри iframe с заданной шириной. Проверяется фактическая ширина документа и загрузка ресурсов.</p>
+    <label for="width">Ширина области просмотра:</label>
+    <select id="width">
+      <option value="320">320 px</option>
+      <option value="768">768 px</option>
+      <option value="1024">1024 px</option>
+      <option value="1280" selected>1280 px</option>
+      <option value="1440">1440 px</option>
+    </select>
+    <p class="checks__status" id="result" role="status">Загрузка…</p>
+  </header>
+  <iframe class="checks__frame" id="preview" title="Сайт в выбранной ширине" src="../index.html"></iframe>
+</body>
+</html>

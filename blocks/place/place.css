@@ -1,0 +1,12 @@
+.place {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "photo content";
+  min-height: 600px;
+  background: #f2f2f2;
+}
+@media (max-width: 1024px) { .place { min-height: 480px; } }
+@media (max-width: 768px) { .place { min-height: 420px; } }
+@media (max-width: 600px) {
+  .place { grid-template-columns: minmax(0, 1fr); grid-template-areas: "photo" "content"; min-height: 0; }
+}

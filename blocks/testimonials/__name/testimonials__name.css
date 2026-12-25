@@ -1,0 +1,9 @@
+.testimonials__name {
+  font-family: 'Courier New', monospace;
+  margin: 0 0 28px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+@media (max-width: 600px) { .testimonials__name { margin-bottom: 12px; } }

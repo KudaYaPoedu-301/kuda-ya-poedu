@@ -1,0 +1,7 @@
+.intro__title {
+  margin: 0;
+  max-width: 640px;
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.25;
+  font-weight: 700;
+}
