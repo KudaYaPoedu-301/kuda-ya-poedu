@@ -1,0 +1,5 @@
+.testimonials {
+  padding: 152px clamp(24px, 5.55vw, 80px) 140px;
+}
+@media (max-width: 1024px) { .testimonials { padding-top: 96px; padding-bottom: 96px; } }
+@media (max-width: 600px) { .testimonials { padding-top: 64px; padding-bottom: 64px; } }

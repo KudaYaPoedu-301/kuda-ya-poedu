@@ -1,0 +1,11 @@
+.testimonials__list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 56px;
+  padding: 0;
+  margin: 132px 0 0;
+}
+@media (max-width: 1024px) { .testimonials__list { gap: 32px; margin-top: 80px; } }
+@media (max-width: 768px) { .testimonials__list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .testimonials__list { grid-template-columns: minmax(0, 1fr); margin-top: 48px; gap: 32px; } }

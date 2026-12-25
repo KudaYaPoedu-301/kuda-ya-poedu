@@ -1,0 +1,9 @@
+.testimonials__label {
+  color: #e6a16e;
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 32px;
+}
