@@ -1,0 +1,8 @@
+.intro__image {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  justify-self: center;
+}
