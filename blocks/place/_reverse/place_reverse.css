@@ -1,0 +1,2 @@
+.place_reverse { grid-template-areas: "content photo"; }
+@media (max-width: 600px) { .place_reverse { grid-template-areas: "photo" "content"; } }
